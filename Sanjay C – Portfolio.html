@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanjay C – Data and Web Developer</title>
+<meta name="claude:search" content="Personal portfolio of an aspiring data analyst and web developer. A fixed side panel holds the name, section links, LinkedIn and GitHub; the main column has experience, expandable project rows, hackathons, certifications and skills. Teal and ink colours with a light and dark theme switch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F1F4F5; --panel:#E6ECEE; --ink:#0F1E2B; --muted:#51606D; --line:#CBD5DA; --accent:#0B7A85; --accent-ink:#FFFFFF; --soft:#D6EBEC;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1419; --panel:#101C23; --ink:#E8EEF1; --muted:#9FB0BA; --line:#223540; --accent:#4FC3CC; --accent-ink:#06161A; --soft:#12303A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1419; --panel:#101C23; --ink:#E8EEF1; --muted:#9FB0BA; --line:#223540; --accent:#4FC3CC; --accent-ink:#06161A; --soft:#12303A; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Newsreader,Georgia,serif;font-size:18px;line-height:1.65}
+h1,h2,h3,.ui{font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:6px;z-index:10}
+.skip:focus{left:8px}
+.layout{display:grid;grid-template-columns:300px 1fr;min-height:100%}
+.rail{position:sticky;top:0;align-self:start;padding:44px 32px;border-right:1px solid var(--line);background:var(--panel);min-height:100vh;display:flex;flex-direction:column;gap:28px}
+.rail h1{font-size:2.3rem;font-weight:800;letter-spacing:-.03em;line-height:1;margin:0}
+.rail .role{margin:8px 0 0;color:var(--muted);font-size:1rem}
+.rail nav{display:flex;flex-direction:column;gap:2px}
+.rail nav a{font-family:"Schibsted Grotesk",Arial,sans-serif;font-weight:600;font-size:.98rem;color:var(--muted);text-decoration:none;padding:7px 12px;border-left:3px solid transparent}
+.rail nav a:hover{color:var(--ink)}
+.rail nav a.on{color:var(--ink);border-left-color:var(--accent);background:var(--soft)}
+.links{display:flex;flex-direction:column;gap:10px;margin-top:auto}
+.btn{font-family:"Schibsted Grotesk",Arial,sans-serif;font-weight:600;font-size:.95rem;display:block;text-align:center;padding:10px 16px;border-radius:6px;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{filter:brightness(1.08)}
+main{padding:56px clamp(24px,6vw,72px) 80px;max-width:860px}
+section{padding-top:8px;margin-bottom:64px}
+h2{font-size:1.05rem;font-weight:800;letter-spacing:.01em;margin:0 0 20px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.statement{font-family:"Schibsted Grotesk",Arial,sans-serif;font-weight:800;font-size:clamp(2rem,5.2vw,3.2rem);letter-spacing:-.03em;line-height:1.08;margin:0 0 22px}
+.lead{color:var(--muted);max-width:34em;margin:0}
+.row{display:grid;grid-template-columns:200px 1fr;gap:6px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .when{font-family:"Schibsted Grotesk",Arial,sans-serif;font-size:.9rem;color:var(--muted);font-weight:600}
+.row h3{font-size:1.05rem;margin:0 0 2px}
+.row p{margin:0;color:var(--muted)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center;padding:16px 0}
+summary::-webkit-details-marker{display:none}
+summary h3{font-size:1.08rem;margin:0}
+summary .tag{font-family:"Schibsted Grotesk",Arial,sans-serif;font-size:.85rem;color:var(--muted);grid-column:1}
+summary::after{content:"+";grid-column:2;grid-row:1 / span 2;font-family:"Schibsted Grotesk",Arial,sans-serif;font-size:1.6rem;line-height:1;color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details>p{margin:0 0 18px;color:var(--muted);max-width:36em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-family:"Schibsted Grotesk",Arial,sans-serif;font-size:.9rem;font-weight:600;padding:5px 14px;border-radius:99px;background:var(--soft)}
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.skillgrid h3{font-size:.98rem;margin:0 0 10px}
+.more{margin-top:14px}
+.foot{color:var(--muted);font-size:.9rem}
+.theme{position:fixed;right:max(16px,env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px));z-index:5;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:1.1rem;cursor:pointer}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .rail{position:static;min-height:0;border-right:0;border-bottom:1px solid var(--line);padding:28px 24px 22px;gap:18px}
+  .rail nav{flex-direction:row;flex-wrap:wrap;gap:4px 6px}
+  .rail nav a{border-left:0;border-bottom:3px solid transparent;padding:6px 8px}
+  .rail nav a.on{border-bottom-color:var(--accent);background:transparent}
+  .links{flex-direction:row;margin-top:0}
+  .links .btn{flex:1}
+  .row{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme">◐</button>
+<div class="layout">
+  <aside class="rail">
+    <div>
+      <h1>Sanjay C</h1>
+      <p class="role">Aspiring data analyst and web developer</p>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#hackathons">Hackathons</a>
+      <a href="#learning">Certifications</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <div class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/sanjay-c-analyst/">LinkedIn</a>
+      <a class="btn" href="https://github.com/sanjayc-16">GitHub</a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section id="about">
+      <p class="statement">I turn raw data and business needs into tools people can use.</p>
+      <p class="lead">I work across data analysis and full stack web development. I have completed three data science internships and a full stack internship, and I have taken part in three hackathons. I am looking for an entry-level role or internship where I can keep learning on real problems.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="row"><div class="when">Yuva Intern · Coimbatore</div><div><h3>Data Science Project Coordinator Intern</h3><p>Coordinated a data science project and wrote the stakeholder communication plan and final report.</p></div></div>
+      <div class="row"><div class="when">Yuva Intern · Hyderabad</div><div><h3>Virtual Data Exploration Intern</h3><p>Explored a real dataset in Python, including the NYC taxi trip analysis.</p></div></div>
+      <div class="row"><div class="when">Yuva Intern · Nagpur</div><div><h3>Junior Data Scientist Intern</h3><p>Worked on data science tasks as part of the Yuva Intern programme.</p></div></div>
+      <div class="row"><div class="when">Future Interns · 2026</div><div><h3>Full Stack Web Development Intern</h3><p>Built a client lead management system and a local business website, and published the work with documentation.</p></div></div>
+      <div class="row"><div class="when">Maiyam</div><div><h3>Learning and development</h3><p>Full-stack (MERN) app and web development, data analytics, artificial intelligence, UI/UX design, digital marketing and entrepreneurship.</p></div></div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <details>
+        <summary><h3>NYC Taxi Data Exploration</h3><span class="tag">Yuva Intern · Python · 2025 TLC Yellow Taxi data</span></summary>
+        <p>Cleaned and explored three months of New York taxi trip records to understand trip patterns, fares and timing.</p>
+      </details>
+      <details>
+        <summary><h3>Stakeholder Communication Plan</h3><span class="tag">Yuva Intern · Demand forecasting · Reporting</span></summary>
+        <p>Prepared a communication plan and final report that explains a demand forecasting model to a textile firm’s stakeholders.</p>
+      </details>
+      <details>
+        <summary><h3>Smart Ration Management System</h3><span class="tag">Vector hackathon · SIMATS</span></summary>
+        <p>A hackathon project to manage ration distribution digitally, built with a team within the event time limit.</p>
+      </details>
+      <details>
+        <summary><h3>Client Lead Management System</h3><span class="tag">Future Interns · Full stack · Mini CRM</span></summary>
+        <p>A web application for recording client leads, tracking their status and keeping follow-ups in one place.</p>
+      </details>
+      <details>
+        <summary><h3>Icy Corner Café Website</h3><span class="tag">Future Interns · Full stack · Local business</span></summary>
+        <p>A website for a local café with an order builder, bill receipt and table booking, prepared with a business pitch.</p>
+      </details>
+      <p class="more foot">More code is on <a href="https://github.com/sanjayc-16">my GitHub profile</a>.</p>
+    </section>
+
+    <section id="hackathons">
+      <h2>Hackathons</h2>
+      <div class="row"><div class="when">SIMATS</div><div><h3>Vector hackathon</h3><p>Built the Smart Ration Management System.</p></div></div>
+      <div class="row"><div class="when">Thandalam, Chennai</div><div><h3>INIT-HACK 2.0 – Technothan 2026</h3><p>A one-day IET collaborative hackathon organised by the Hackathon Club, SIMATS Engineering.</p></div></div>
+      <div class="row"><div class="when">Chennai</div><div><h3>HACKNOVA ’26</h3><p>A national-level inter-college hackathon organised by the IEEE Student Branch, Rajalakshmi Institute of Technology.</p></div></div>
+    </section>
+
+    <section id="learning">
+      <h2>Certifications</h2>
+      <div class="row"><div class="when">Skill Digital Hub</div><div><h3>AI for Electronics (English)</h3></div></div>
+      <div class="row"><div class="when">Skill Digital Hub</div><div><h3>SOAR – AI to be Aware</h3></div></div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skillgrid">
+        <div><h3>Data analysis</h3><div class="chips"><span>Python</span><span>Tableau</span><span>Data cleaning</span><span>Stakeholder reporting</span></div></div>
+        <div><h3>Web development</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Full stack</span><span>Git and GitHub</span></div></div>
+      </div>
+    </section>
+
+    <p class="foot">© <span id="yr">2026</span> Sanjay C</p>
+  </main>
+</div>
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var links=[].slice.call(document.querySelectorAll('.rail nav a'));
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});map[e.target.id].classList.add('on')}
+      });
+    },{rootMargin:'-20% 0px -70% 0px'});
+    Object.keys(map).forEach(function(id){var s=document.getElementById(id);if(s)io.observe(s)});
+  }
+  var root=document.documentElement,btn=document.getElementById('theme');
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;
+    root.setAttribute('data-theme',dark?'light':'dark');
+  });
+})();
+</script>
+</body>
+</html>
