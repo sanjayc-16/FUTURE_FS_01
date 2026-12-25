@@ -56,7 +56,7 @@ A responsive one-page portfolio website that presents my experience, projects, h
 
 ```
 FUTURE_FS_01/
-├── index.html
+├── Sanjay C - Portfolio.html
 └── README.md
 ```
 
