@@ -43,7 +43,7 @@ A responsive one-page portfolio website that presents my experience, projects, h
 ## Run locally
 
 1. Download or clone this repository.
-2. Open `index.html` in any browser.
+2. Open `Sanjay C - Portfolio.html` in any browser.
 
 ## Deploy with GitHub Pages
 
